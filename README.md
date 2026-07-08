@@ -1,4 +1,4 @@
-👋 Hii Myself Rohan Sanjay Lokhande
+👋 Hey Hii Myself Rohan Sanjay Lokhande
 ---
 
 💻 Aspiring Full Stack Java Developer | Learning Java & DSA | Building Projects | Continuous Learning
