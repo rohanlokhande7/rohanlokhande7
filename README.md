@@ -32,7 +32,7 @@
 
 - 📧 Email: **lokhanderohan524@gmail.com**
 - 🐙 GitHub: **github.com/rohanlokhande77**
-- 💼 LinkedIn: **www.linkedin.com/in/rohanlokhande-0b5895337**
+- 💼 LinkedIn: **[www.linkedin.com/in/rohanlokhande-0b5895337](https://www.linkedin.com/in/rohan-lokhande-0b5895337?)**
 
 ---
 
