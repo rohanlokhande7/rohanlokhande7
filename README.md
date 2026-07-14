@@ -3,7 +3,7 @@
 
 💻 Aspiring Full Stack Java Developer | Learning Java & DSA | Building Projects | Continuous Learning
 
-- 🎓 I'm a TYBCA student.
+- 🎓 I'm a BCA student.
 - 🌱 Currently learning Java, SQL, and Web Development.
 - 🎯 To become a skilled Full Stack Java Developer by continuously learning, building real-world projects, and improving my problem-solving and software development skills.
   
