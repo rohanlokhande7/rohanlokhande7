@@ -3,8 +3,8 @@
 
 💻 Aspiring Full Stack Java Developer | Learning Java & DSA | Building Projects | Continuous Learning
 
-- 🎓 I'm a BCA student.
-- 🌱 Currently learning Java, SQL, and Web Development.
+- 🎓 I'm a TYBCA student.
+- 🌱 Currently learning Core Java, SQL, and Web Technologies.
 - 🎯 To become a skilled Full Stack Java Developer by continuously learning, building real-world projects, and improving my problem-solving and software development skills.
   
 - 📫 Reach me: lokhanderohan524@gmail.com
@@ -31,7 +31,7 @@
  📫 Connect With Me
 
 - 📧 Email: **lokhanderohan524@gmail.com**
-- 🐙 GitHub: **github.com/rohanlokhande7**
+- 🐙 GitHub: **https://github.com/rohanlokhande7**
 - 💼 LinkedIn: **[www.linkedin.com/in/rohanlokhande-0b5895337](https://www.linkedin.com/in/rohan-lokhande-0b5895337?)**
 
 ---
